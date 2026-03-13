@@ -5,7 +5,7 @@ import org.springframework.stereotype.Component;
 @Component
 public class Course {
     private final int id = 301;
-    private final String course = "Spring Core";
+    private final String course = "Spring Framework";
     private final String dateOfCompletion = "25-Jan-2026";
 
     @Override

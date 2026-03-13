@@ -5,8 +5,8 @@ import org.springframework.stereotype.Component;
 
 @Component
 public class Student {
-    private final int id = 10;
-    private final String name = "Divya";
+    private final int id = 101;
+    private final String name = "Varshini";
     private final String gender = "Female";
 
     @Autowired
